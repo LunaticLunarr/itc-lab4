@@ -3,3 +3,5 @@
 A practice repository for learning Git and GitHub.
 
 Name: YOUR NAME
+
+Lab date: LAB DATE
